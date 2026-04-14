@@ -1,0 +1,17 @@
+{
+  "name": "paybybot",
+  "version": "0.1.0",
+  "description": "Official SDK for payby.bot — agent + merchant helpers for the invoice-JWT protocol.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./agent": "./src/agent.js",
+    "./merchant": "./src/merchant.js",
+    "./webhook": "./src/webhook.js"
+  },
+  "files": ["src", "README.md"],
+  "engines": { "node": ">=20" },
+  "keywords": ["payby.bot", "payments", "agents", "stripe", "jwt"],
+  "license": "MIT"
+}
